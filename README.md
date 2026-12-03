@@ -8,7 +8,7 @@ processing flows, and bank card management — across both web and mobile.
 I care about clean code and getting the details right.
 
 - 🏢 Frontend Developer at **Wallee** (Luxembourg, remote)
-- 🌍 Based in Utrecht, Netherlands
+- 🌍 Based in Zwolle, Netherlands
 - 🗣️ English (C1) · Polish (B2) · Russian (native)
 
 ---
