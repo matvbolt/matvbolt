@@ -41,15 +41,6 @@ I care about clean code and getting the details right.
 
 ---
 
-### 🚀 Featured Projects
-
-**[Tabiya](https://github.com/matvbolt/tabiya)** — [live demo](https://tabiya-one.vercel.app)
-
-Online chess app: real-time games, a Stockfish bot, opening theory and
-community articles. Built with React, TypeScript, Vite and Supabase.
-
----
-
 ### 🌐 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matvey-bolt/)
